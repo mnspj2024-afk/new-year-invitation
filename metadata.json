@@ -1,0 +1,6 @@
+{
+  "name": "New Year Gathering 2027",
+  "description": "Interactive Maroon Retro Party digital invitation for New Year Gathering 2027 — Anak-anak Mas Dor.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
