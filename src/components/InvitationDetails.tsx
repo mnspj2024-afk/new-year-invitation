@@ -307,9 +307,10 @@ export const InvitationDetails: React.FC<InvitationDetailsProps> = ({
                   </p>
                   <p className="mt-3 inline-block bg-[#D6A954]/35 border border-[#4A0E1E]/25 rounded-[8px] px-3 py-1 font-body font-extrabold text-[11.5px] tracking-[0.04em] text-[#4A0E1E] tabular-nums">
                     MIN. Rp30K – MAX. Rp50K
-                    Physical items only (no food, drinks, or consumables, or secondhand items)
-                  Include a meaningful quote, words of wisdom, or an uplifting message with your gift. It could be an inspiration, a little reminder, or a wish for the year ahead. ✨
-                  </p>
+                    <br Physical items only (no food, drinks, or consumables, or secondhand items)
+                  Include a meaningful quote, words of wisdom, or an uplifting message with your gift
+                  </br>
+                   </p>
                 </div>
               </article>
 
