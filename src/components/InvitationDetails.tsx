@@ -34,11 +34,11 @@ import {
   fireSparklePop,
 } from '../utils/exportInvite';
 
-const DISCO_IMG = '/src/assets/images/maroon_disco_ball_1798523083567.jpg';
-const GIFT_IMG = '/src/assets/images/maroon_gift_retro_1798523080790.jpg';
-const POTLUCK_IMG = '/src/assets/images/maroon_potluck_retro_1798523080574.jpg';
-const CONTROLLER_IMG = '/src/assets/images/maroon_controller_retro_1798523081059.jpg';
-const FASHION_IMG = '/src/assets/images/maroon_fashion_retro_1798523082624.jpg';
+const DISCO_IMG = `${import.meta.env.BASE_URL}src/assets/images/maroon_disco_ball_1798523083567.jpg`;
+const GIFT_IMG = `${import.meta.env.BASE_URL}src/assets/images/maroon_gift_retro_1798523080790.jpg`;
+const POTLUCK_IMG = `${import.meta.env.BASE_URL}src/assets/images/maroon_potluck_retro_1798523080574.jpg`;
+const CONTROLLER_IMG = `${import.meta.env.BASE_URL}src/assets/images/maroon_controller_retro_1798523081059.jpg`;
+const FASHION_IMG = `${import.meta.env.BASE_URL}src/assets/images/maroon_fashion_retro_1798523082624.jpg`;
 
 interface ArtImageProps {
   src: string;
