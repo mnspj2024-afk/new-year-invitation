@@ -306,11 +306,12 @@ export const InvitationDetails: React.FC<InvitationDetailsProps> = ({
                     &ldquo;Bring your wrapped surprise!&rdquo;
                   </p>
                   <p className="mt-3 inline-block bg-[#D6A954]/35 border border-[#4A0E1E]/25 rounded-[8px] px-3 py-1 font-body font-extrabold text-[11.5px] tracking-[0.04em] text-[#4A0E1E] tabular-nums">
-                    MIN. Rp30K – MAX. Rp50K
-                    <br Physical items only (no food, drinks, or consumables, or secondhand items)
-                  Include a meaningful quote, words of wisdom, or an uplifting message with your gift
-                  </br>
-                   </p>
+  MIN. Rp30K – MAX. Rp50K
+  <br />
+  Physical items only (no food, drinks, consumables, or secondhand items)
+  <br />
+  Include a meaningful quote, words of wisdom, or an uplifting message with your gift.
+</p>
                 </div>
               </article>
 
