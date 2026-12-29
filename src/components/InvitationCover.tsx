@@ -3,7 +3,7 @@ import { Disc3, Volume2, VolumeX } from 'lucide-react';
 import { DiscoFirework, RetroStar } from './RetroDoodles';
 import { fireSparklePop } from '../utils/exportInvite';
 
-const DISCO_IMG = '/src/assets/images/maroon_disco_ball_1798523083567.jpg';
+const DISCO_IMG = `${import.meta.env.BASE_URL}src/assets/images/maroon_disco_ball_1798523083567.jpg`;
 
 interface InvitationCoverProps {
   isExiting: boolean;
